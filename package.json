@@ -67,10 +67,10 @@
             }
         },
         "./otel": {
-            "types": "./dist/extensions/opentelemetry.d.ts",
+            "types": "./dist/extensions/otel.d.ts",
             "node": {
-                "import": "./dist/extensions/opentelemetry.js",
-                "default": "./dist/extensions/opentelemetry.js"
+                "import": "./dist/extensions/otel.js",
+                "default": "./dist/extensions/otel.js"
             }
         }
     },
